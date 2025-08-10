@@ -1,0 +1,49 @@
+.body {
+    background-image: url('https://images.unsplash.com/photo-1484417894907-623942c8ee29?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8d2ViJTIwZGV2ZWxvcGVyfGVufDB8fDB8fHww');
+    background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: "Roboto", sans-serif;
+  color: white;
+ 
+}
+
+.nav {
+    display: inline;
+}
+    
+
+
+section {
+    font-weight: 400;
+    
+}
+
+#btn {
+    background-color: grey;
+    color: black;
+    padding: 10px;
+    border-width: 2px;
+}
+
+#ul {
+    text-align: center;
+    
+}
+
+.a {
+    text-decoration: none;
+    background-color: gold;
+    padding: 10px;
+    margin-right: 20px;
+    color: black;
+}
+
+.a:hover {
+    text-decoration: underline;
+}
+
+#head {
+    color: gold;
+}
+
